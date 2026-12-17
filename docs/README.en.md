@@ -16,21 +16,24 @@
 **1. Install the skill.** On a computer with Blender installed, ask Codex to install [Anime Character Studio](https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio).
 
 ```text
-Use $skill-installer to install
-from this GitHub repository
-ycwdjb599-hub/anime-character-studio
-Path  skills/anime-character-studio
+Use $skill-installer.
+GitHub owner  ycwdjb599-hub
+Repo  anime-character-studio
+Install the same-named skill
+from the skills folder.
 ```
 
 **2. Attach your art.** In a new chat, share a character drawing you have permission to use. To review the face before committing to a full build, try this.
 
 ```text
-Use $anime-character-studio to make
-an editable Blender character.
+Use $anime-character-studio
+to make an editable character
+in Blender from my art.
 Show the front, both profiles,
-both three-quarter views and a turn.
-Wait for my feedback before making
-the body, clothes and rig.
+both three-quarter views and
+a full head turn. Wait for my
+feedback before building the
+body, clothes and rig.
 ```
 
 With stills alone, Codex explains which details it can see and what it would have to infer. It asks before generating more art and waits for your choice.

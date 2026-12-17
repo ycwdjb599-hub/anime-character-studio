@@ -3,7 +3,7 @@
   <img src="docs/media/plum.webp" alt="阿笺身着红梅初雪，同一角色侧望、抬头和眨眼的三张 Blender 渲染" width="100%">
 </p>
 
-<p align="center"><strong>从一张原画，到会转头、会笑的 Blender 角色</strong></p>
+<p align="center"><strong>让画里的角色在 Blender 里动起来</strong></p>
 
 <p align="center">
   <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip"><strong>下载 Skill ZIP</strong></a>
@@ -16,17 +16,20 @@
 **第一句，安装。** 在装有 Blender 的电脑上打开 Codex，发这条消息安装 [Anime Character Studio](https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio)。
 
 ```text
-请用 $skill-installer 从以下仓库安装
-ycwdjb599-hub/anime-character-studio
-目录 skills/anime-character-studio
+请用 $skill-installer 安装
+以下 GitHub 仓库的同名技能。
+作者 ycwdjb599-hub
+仓库 anime-character-studio
+位置 skills 目录下
 ```
 
 **第二句，做你的角色。** 安装后新开对话，附上一张你有权使用的角色图。想先把脸做好，可以这样说。
 
 ```text
 用 $anime-character-studio
-把图里的人物做成可编辑的 Blender 角色。
-先看正脸、左右斜脸、侧脸和连续转面。
+按图制作可编辑的 Blender 角色。
+先给我看正脸、两侧斜脸和侧脸，
+再看一圈连续转面。
 我确认后再做身体、服装和绑定。
 ```
 
