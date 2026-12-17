@@ -18,10 +18,15 @@ For a new build, read [reference intake and video prompts](references/inputs.md)
 3. **只有图片、还没做选择时，即使已有六视图和全身三视图，也要先让用户选。** Explain what a steady 8–10 second head orbit would clarify. Present **A** send an existing clip, **B** create one with the supplied prompt, **C** proceed with images alone. Include the matching prompt from the reference guide in this reply. For a six-view head sheet, copy the block verbatim. Keep duration and extra style descriptions out of the block.
 4. **Wait for the choice.** End the reply before writing build scripts, creating a mesh or test rendering. A general request to make the character, detailed pictures, silence or permission to generate more stills cannot select C. For A or B, wait for the video unless the user changes their choice.
 
-## 建模与检查 / Build and review
+## 建模与验收 / Build and review
+
+After intake, read [visual targets, iteration and stop conditions](references/quality.md) before building or resuming. Apply them to the requested scope. Respect explicit user checkpoints. Otherwise continue the work within the current run without waiting for “继续”.
+
+**能打开、绑定正常、视频已导出，只说明这些功能通过了检查。还有明显且可修的外观差距时，继续修改、实渲和对照。**
 
 1. **先做形 / Shape.** Preserve the source and approved front. Match camera, scale and crop. Fit width from the front, depth from the profile, and the turn of the eye corners, temples, cheeks and jaw from three-quarter views. Compare the entire head including the back, hair and ears. Build a stable, editable head. With the expression locked, verify that orbiting the camera alone leaves the base geometry still. Consult [craft notes](references/craft.md) for the first build and to diagnose poor views.
 2. **再设色 / Finish.** Match the reference's linework, occlusion, iris, skin and hair in actual renders. Keep expressions working. Fix static geometry before considering subtle view corrections. For a full character, [build and rig the body](references/body.md) as well. Respect a head-only request.
-3. **转起来看 / Verify.** Compare actual renders side by side with the reference. Inspect and fix the largest visible mismatch. Recheck the same shot, neighbours and approved front. Watch a full turn, including unused angles and both sides. Test up/down views and real expressions. Revert a closer still that worsens motion. Reopen the separate .blend, check dependencies and deliver it with renders, motion preview and remaining differences.
+3. **反复对照 / Refine.** Render a baseline. Inspect the reference beside the render. Fix the worst view first on a separate candidate. Re-render the same shot, neighbours, opposite side and approved front. Keep the best version, roll back regressions and repeat while a clear, feasible improvement remains. Record the evidence and next action after each round.
+4. **转起来看 / Verify.** Inspect a full turn including both sides, intermediate views and the loop seam. Check up/down views and working expressions. Reopen the chosen .blend and verify dependencies and motion. Report visual and technical results separately, with render evidence. Missing required checks, major unresolved defects or stalled progress require a clearly labeled partial delivery. Never invent a likeness score.
 
 [Local tools](references/tools.md) are optional. A preset is a starting point. Never present a stock face, a billboard or the input video as a finished model. No upload or paid service is implied.

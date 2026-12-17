@@ -52,6 +52,16 @@ Attach a drawing of your character and any existing views, footage or model. For
 Use $anime-character-studio to build an editable Blender character from my reference. Show me the head from the front, both three-quarter views, both profiles and a continuous turn. Wait for my feedback before making the body, clothes and rig.
 ```
 
+## 怎么判断该继续修还是交付 / Visual review
+
+选定参考素材后，Codex 会把原画、当前最佳版和候选版放在同一机位下比较，优先修最差的角度，再检查相邻角度、另一侧和已认可的正脸。如果静帧更像了，转动时却突然变脸，就保留原来的最佳版。你不必每轮都说“继续”。
+
+[分角度美术目标和验收方法](skills/anime-character-studio/references/quality.md)覆盖正脸、两侧斜脸、侧脸、后脑和整体画风。百分比用来表达美术预期。没有可靠参考的角度会标明推测，脚本不会自动给人物打相似度分数。
+
+交付时会分开说明外观和技术检查结果。若受阻或多种尝试都没改善，会保留最佳文件，标明未完成项，并在本地记录下一步。中断后可在同一项目继续。
+
+Codex compares the weakest view with the reference and the best saved version. It rechecks nearby angles, the opposite side and the approved front, and keeps a local record for resuming. [Visual targets](skills/anime-character-studio/references/quality.md) guide artistic review. Technical checks alone cannot establish likeness.
+
 ## 范围与验证 / Scope and validation
 
 这是给 Codex 使用的建模工作流和本地工具。示例脚本按输入的尺寸生成头部草稿。角色相似度、斜侧面、表情和动作仍需逐项看图确认。下载包不含 Blender、成品角色或私人参考素材。
