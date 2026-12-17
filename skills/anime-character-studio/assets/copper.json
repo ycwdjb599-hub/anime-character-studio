@@ -1,0 +1,7 @@
+{
+  "_note": "Second independent form for portability checks.",
+  "width_mm": 138, "height": 0.953, "jaw": 0.965, "chin": 0.96, "nose": 0.82, "hairline": 0.875,
+  "eye_gap": 0.45, "eye_open": 0.261, "iris": 0.142, "tilt": -0.012, "brow_slope": -0.035,
+  "lip_half":0.187, "style":"bob", "locks": false, "hair":"85422c", "sheen":"fabf79",
+  "skin":"edb89b","blush":"cc6e5c","shadow":"ae5b46","iris_color":"526739","ink":"602633","backdrop":"e0eeeb"
+}

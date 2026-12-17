@@ -1,0 +1,11 @@
+# 全身人物与动作 / Full character and motion
+
+Only for a full-character request. The optional portrait generator provides a head and neck study. Build the rest in Blender or adapt a compatible user-supplied base. Keep the approved head proportions. Do not count a bust with a collar as a full character.
+
+1. **比例 / Proportions.** Match head-to-height ratio, shoulder width, elbow, wrist, pelvis, knee, ankle and ground line on aligned front and side views. Use a relaxed rigging pose with hands clear of sleeves. For missing views, distinguish user-approved design from inferred layers.
+2. **结构 / Form.** Model volume underneath the outfit wherever motion can expose it. Give elbows, knees and shoulders room to bend. Build palms, thumbs and separated tapered fingers at the reference scale. Fit the neck connection under the jaw. Check the outline at gameplay scale and close up.
+3. **服装 / Clothing.** Establish large silhouettes before trims. Separate inner layers, coat, sleeves, skirt and rigid ornaments where they move differently. Use stable UVs or surface coordinates for embroidery and painted texture. Check collar depth, inside cuffs, hem thickness and shoulder overlap. Keep highlights and edge thickness consistent with the face.
+4. **绑定 / Rig.** Preserve existing armature rest pose, groups, pivots and actions. On a new rig build a root, pelvis, spine, neck/head, clavicles, arms, hands, legs and feet. Add finger, skirt or accessory controls where useful. Enforce consistent transforms, mirrored bone axes and normalized deform weights. Refine each joint in a bent pose. Blend neck weights under the jaw. Move rigid accessories with their attachment. Keep expression controls independent.
+5. **测试 / Test.** In a separate action check head turns, blink with smile, lifted arm, elbow bend, hand close, walking, high knee and foot contact. Inspect transitions and both silhouettes. Fix sleeve clipping and skirt drag in motion. Return to the approved neutral pose. Reopen the saved .blend to verify drivers, packed images, missing paths and action playback. Include a full-body turn and a motion preview. Export other formats only when requested and re-import for verification.
+
+交付时分清能动的部位、实际测试过的动作和未解决的穿插。不要把未测试的游戏引擎导入写成已经兼容。

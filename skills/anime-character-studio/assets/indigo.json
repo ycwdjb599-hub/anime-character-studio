@@ -1,0 +1,13 @@
+{
+  "_note": "Original studio swatch. Replace dimensions using the supplied character, never use this as an identity target.",
+  "width_mm": 149, "jaw": 1.04, "height": 1.032, "chin": 1.13, "nose": 1.12,
+  "eye_gap": 0.431, "eye_open": 0.194, "tilt": 0.023, "iris": 0.114, "brow_y": 0.32, "brow_slope": 0.021,
+  "iris_color": "376862", "hair": "262435", "sheen": "807ba3", "skin": "ffdbbf", "flush": 0.76,
+  "style": "knot", "knot_z": 1.873, "knot_radius": 0.422, "hairline": 0.99,
+  "flowers": [[-0.873,-0.804,1.204,0.167,6,"f6dba3"],[-1.015,-0.724,1.04,0.105,5,"dd9977"]],
+  "strokes": [
+    {"name":"Pin","points":[[-1.20,0.218,1.79],[0,0.296,1.78],[0.89,0.218,1.79]],"radius":0.029,"color":"bc874b","taper":0.06},
+    {"name":"Tassel","points":[[-1.18,0.218,1.79],[-1.245,0.216,1.512],[-1.284,0.19,1.341]],"radius":0.016,"color":"ba643c","taper":0.19}
+  ],
+  "backdrop":"f4ecde"
+}
