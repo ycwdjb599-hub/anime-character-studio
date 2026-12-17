@@ -1,12 +1,28 @@
 # 参考素材 / Reference intake
 
-Accept a picture as the entry point. Use the chosen face and linework as identity anchors. A full-body sheet can be excellent for wardrobe while the head is only 90 pixels high. If so, request a close-up or offer a same-person head sheet. Never silently change identity to match a more detailed generated view.
+## 收到什么，先说什么 / First reply
+
+With no files, ask for a clear drawing or the local file path. Explain that a close-up helps with expression, a full-body view helps with clothes and proportion, and an existing turn can be sent immediately. One drawing is enough to start assessing the references. Avoid asking for all of them.
+
+Inspect framing and actual coverage before deciding what is missing. Identify the approved face and style. If a full-body sheet leaves the face tiny, suggest a close-up. In two or three sentences, name the useful views, the most important gap and how a clip helps. Give the choices and prompt together. Ask before making extra images. If a sheet is needed for the clip, identify what it should show and get approval for the result first.
+
+例如，用户给了同一侧的六个头部角度和一张全身三视图时，可以这样说。
+
+> 头部图能看清正脸和一侧的眼形、鼻唇轮廓。全身图补了发髻背面和衣服层次。另一侧眼尾怎样被遮住、脸颊转过来时从哪里收进去，还需要推测。建议用头部图做一段 8–10 秒的水平环绕，帮助核对这些变化。头顶和下巴底面仍需另外参考或推测。
+>
+> A. 有现成视频，直接发给我。
+>
+> B. 想生成视频，使用下方提示词，把结果发回来。
+>
+> C. 只用现有图片建模，我会标出需要推测的地方。
+
+Follow the options with the complete prompt. Accept ordinary language answers. If the user chooses A or B, tell them which file to send and wait. An explicit request to skip video or use stills alone settles the choice, including in the first message. If they only approve making a sheet, return to the unresolved video choice after they approve the sheet.
 
 只有正面时可以这样问用户。
 
 > 正脸和配色已经清楚，耳后、后脑和鼻梁的纵深还需要推测。可以让我按这张图补一张同一个人的多角度头部设定吗？你也可以直接给我侧面图或转面视频。
 
-If authorized and an image tool is available, use the original as an identity reference. Review the resulting faces, not just the layout. Show the user the result and indicate any inventions before treating them as approved. If the user has already given adequate images or a useful clip, skip this request.
+If authorized and an image tool is available, use the original as an identity reference. Check the resulting faces, show the sheet and identify inferred details. When the stills already cover the needed angles, skip generating extra artwork. The video choice remains open until the user settles it.
 
 ## 补图 / Optional sheet
 
@@ -16,7 +32,7 @@ For an English-speaking artist, request six equal-sized studies of the same comp
 
 ## 即梦或同类工具 / Turnaround clip
 
-Recommend 8–10 seconds. Offer one block in the user's language. Keep the duration in the UI where possible. The Chinese text below assumes one six-view sheet. Adapt the first sentence to the actual input if necessary. Do not impose a different art style or claim a provider guarantees the result.
+Suggest setting 8–10 seconds in the video tool, outside the prompt. Recommend using only the head sheet when available. Return one copyable block in the user's language. For a six-view head sheet, reproduce the corresponding block below verbatim. For other inputs, change only the opening sentence to describe the actual image count and framing. For a single drawing, use “请以原画中的这一个人物为依据，理解其头部的立体结构。” Translate if needed. Keep the rest intact unless the user requests a change. Do not add character descriptions, style labels, duration, extra negative prompts or new art direction. The user sends the chosen image to the video tool themselves.
 
 ```text
 参考图展示的是同一个人物在六个不同角度下的头部设定，请结合所有视角理解人物的完整立体结构。视频中只出现一个居中的人物头部特写，禁止分屏、拼图或出现多个头像。严格保持参考图原有的画风、笔触、色彩、五官、脸型和发型，不对人物进行任何重新设计。人物如同静止的雕塑，双眼始终睁开，眼皮和眼球保持静止，绝对禁止眨眼，表情始终不变。摄影机围绕人物头部进行水平、匀速、单方向的顺时针360度完整环绕拍摄。从正面开始，依次经过左侧面、完整后脑勺、右侧面，最终回到正面。全程沿同一方向持续运动，禁止倒转、折返、停顿或来回摆动。镜头始终聚焦完整头部，保持相同的拍摄距离、高度和构图，一镜到底。除了观察角度发生变化，其他所有内容均保持静止，始终保持原图画风。
@@ -28,4 +44,6 @@ The six views show one character. Combine them into one centered close-up of the
 
 ## Returning footage
 
-Check for a real back of head, repeat angles, blinks, drifting scale and changing ornaments. Split at reversals. Keep the useful interval from an incomplete clip. The best front may still be the source illustration. Estimate yaw from feature overlap and visibility of ears, eyes and nose. Record confidence. Never convert elapsed fraction to angle unless independently verified. Horizontal footage carries no direct evidence for elevation.
+Inspect the footage before fitting. Check for a real back of head, repeated angles, reversals, blinks, drifting scale, identity changes and changing ornaments. Split at reversals. Keep useful intervals even when a turn is incomplete. Tell the user which angles the clip adds and which gaps remain. Prioritize the approved illustration if the video changes the face. If no usable view can be extracted, explain why and ask for a replacement or permission to proceed with stills. Never silently fall back to C.
+
+Estimate yaw from feature overlap and visibility of ears, eyes and nose. Record confidence. Never convert elapsed fraction to angle unless independently verified. Horizontal footage carries no direct evidence for elevation.

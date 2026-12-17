@@ -30,16 +30,26 @@ Extract the release ZIP into your project's `.agents/skills/` and open the proje
 
 ## 第一次使用 / First run
 
-上传一张你有权使用的角色原画。已有侧面图、视频或可编辑模型也可以一起给。素材不足时，先决定要不要补图。可选的转面视频建议 8–10 秒，[这里有可复制的提示词](skills/anime-character-studio/references/inputs.md)。
+上传一张你有权使用的角色原画就能开始。已有头部特写、侧面图、视频或可编辑模型，可以一起发。做全身时，建议再给一张看得清衣服和身材比例的图。
 
 ```text
-用 $anime-character-studio 根据附件做可编辑的 Blender 人物。先检查参考图，缺少哪些角度请告诉我，补图前征求同意。先做头部，给我正面、左右斜侧面、正侧面实渲和连续转面。等我选定脸型和神态，再做身体、服装和绑定。
+用 $anime-character-studio 根据附件做可编辑的 Blender 人物。先给我看头部的正面、左右斜侧面、正侧面和连续转面。等我选定脸型和神态，再做身体、服装和绑定。
 ```
 
-Attach a drawing of your character and any existing views, footage or model. Try this request.
+Codex 会先说明图中能确认的细节和需要推测的地方。补画角度前会征求你的同意。新角色只有图片时，即使给了多视图，Codex 也会先给出[可复制的视频提示词](skills/anime-character-studio/references/inputs.md)，等你选择后再建模。
+
+| 选择 | 你可以怎么做 |
+| --- | --- |
+| A · 已有转面视频 | 直接发视频。Codex 会检查哪些角度可用。 |
+| B · 想补一段视频 | 把头部图和提示词交给即梦等工具，建议生成 8–10 秒，再把视频发回来。 |
+| C · 只用图片 | 直接说“只用图片建模”。Codex 会说明哪些部分需要推测，继续制作。 |
+
+水平转面有助于判断远侧眼睛何时被挡住、面颊如何过渡。它不能补全俯仰视角。若你已经提供可用视频或明确选择只用图片，Codex 会沿用你的选择。
+
+Attach a drawing of your character and any existing views, footage or model. For a new character with still images alone, Codex explains what is missing, supplies a copyable prompt and waits for your choice. You can send an existing head turn, make an 8–10 second orbit with the prompt, or ask to work from stills alone. A usable video or an explicit stills-only request settles the choice up front.
 
 ```text
-Use $anime-character-studio to build an editable Blender character from my reference. Ask before generating extra views. Show me the head from the front, both three-quarter views, both profiles and a continuous turn. Wait for my feedback before making the body, clothes and rig.
+Use $anime-character-studio to build an editable Blender character from my reference. Show me the head from the front, both three-quarter views, both profiles and a continuous turn. Wait for my feedback before making the body, clothes and rig.
 ```
 
 ## 范围与验证 / Scope and validation
