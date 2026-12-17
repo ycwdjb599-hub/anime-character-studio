@@ -1,77 +1,95 @@
-# Anime Character Studio
+<p align="center">
+  <img src="docs/media/studio.svg" alt="Anime Character Studio · Codex × Blender" width="100%"><br>
+  <img src="docs/media/plum.webp" alt="阿笺身着红梅初雪，同一角色侧望、抬头和眨眼的三张 Blender 渲染" width="100%">
+</p>
 
-用一张人物图开始，把角色做成能在 Blender 里编辑、转动和做表情的三维人物。先看看原图没交代清楚什么，再决定要不要补图或拍一个转面。头部特写和全身角色都可以指定。
+<p align="center"><strong>从一张原画，到会转头、会笑的 Blender 角色</strong></p>
 
-Build an editable Blender character from artwork and optional turnaround footage with Codex. Start with a drawing, add missing views when useful, and inspect real renders between the reference angles.
+<p align="center">
+  <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip"><strong>下载 Skill ZIP</strong></a>
+  &nbsp; · &nbsp; <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases">更新记录</a>
+  &nbsp; · &nbsp; <a href="docs/README.en.md">English</a>
+</p>
 
-**[下载 Skill ZIP / Download](https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip)** · [版本记录 / Releases](https://github.com/ycwdjb599-hub/anime-character-studio/releases) · [查看指令 / Inspect the skill](skills/anime-character-studio/SKILL.md)
+## 用两句话开始
 
-## 安装 / Install
-
-在能运行本机 Blender 的 Codex 中复制下面这句。安装完成后，在下一轮输入 `$anime-character-studio` 检查是否可用。
-
-```text
-请用 $skill-installer 从 https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio 安装这个 Skill。
-```
-
-Or paste this into Codex with local Blender access.
-
-```text
-Use $skill-installer to install https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio
-```
-
-**手动安装 / Manual install**　也可以下载上方 ZIP，解压到项目的 `.agents/skills/`，确认中间只有一层 `anime-character-studio`，再用 Codex 打开这个项目。
-
-Extract the release ZIP into your project's `.agents/skills/` and open the project in Codex. Check the final path matches this example.
+**第一句，安装。** 在装有 Blender 的电脑上打开 Codex，发这条消息安装 [Anime Character Studio](https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio)。
 
 ```text
-.agents/skills/anime-character-studio/SKILL.md
+请用 $skill-installer 从以下仓库安装
+ycwdjb599-hub/anime-character-studio
+目录 skills/anime-character-studio
 ```
 
-## 第一次使用 / First run
-
-上传一张你有权使用的角色原画就能开始。已有头部特写、侧面图、视频或可编辑模型，可以一起发。做全身时，建议再给一张看得清衣服和身材比例的图。
+**第二句，做你的角色。** 安装后新开对话，附上一张你有权使用的角色图。想先把脸做好，可以这样说。
 
 ```text
-用 $anime-character-studio 根据附件做可编辑的 Blender 人物。先给我看头部的正面、左右斜侧面、正侧面和连续转面。等我选定脸型和神态，再做身体、服装和绑定。
+用 $anime-character-studio
+把图里的人物做成可编辑的 Blender 角色。
+先看正脸、左右斜脸、侧脸和连续转面。
+我确认后再做身体、服装和绑定。
 ```
 
-Codex 会先说明图中能确认的细节和需要推测的地方。补画角度前会征求你的同意。新角色只有图片时，即使给了多视图，Codex 也会先给出[可复制的视频提示词](skills/anime-character-studio/references/inputs.md)，等你选择后再建模。
+只有图片时，Codex 会先说清哪些细节有依据、哪些还要推测，再等你选。补图前会征求你的同意。
 
-| 选择 | 你可以怎么做 |
-| --- | --- |
-| A · 已有转面视频 | 直接发视频。Codex 会检查哪些角度可用。 |
-| B · 想补一段视频 | 把头部图和提示词交给即梦等工具，建议生成 8–10 秒，再把视频发回来。 |
-| C · 只用图片 | 直接说“只用图片建模”。Codex 会说明哪些部分需要推测，继续制作。 |
+- **A　发已有视频**　直接附上头部转面，Codex 会检查哪些角度可用。
+- **B　生成一段视频**　把头部图和 [整段提示词](skills/anime-character-studio/references/inputs.md) 放进即梦等工具，建议设为 8–10 秒。生成后把视频发回同一对话。
+- **C　只用原图**　直接说“只用图片建模”。没拍到的部分会标明推测。
 
-水平转面有助于判断远侧眼睛何时被挡住、面颊如何过渡。它不能补全俯仰视角。若你已经提供可用视频或明确选择只用图片，Codex 会沿用你的选择。
+<details>
+<summary><strong>手动安装、升级和运行环境</strong></summary>
 
-Attach a drawing of your character and any existing views, footage or model. For a new character with still images alone, Codex explains what is missing, supplies a copyable prompt and waits for your choice. You can send an existing head turn, make an 8–10 second orbit with the prompt, or ask to work from stills alone. A usable video or an explicit stills-only request settles the choice up front.
+下载 [发布包](https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip)，解压到项目的 `.agents/skills/`，确认 `anime-character-studio` 文件夹里直接放着 `SKILL.md`。
 
-```text
-Use $anime-character-studio to build an editable Blender character from my reference. Show me the head from the front, both three-quarter views, both profiles and a continuous turn. Wait for my feedback before making the body, clothes and rig.
-```
+从 v0.1.1 升级到 v0.1.2 时，先备份自己的改动，替换 `SKILL.md` 并加入 `references/quality.md`，然后新开对话。若 Blender 安装在自定义位置，把可执行文件路径告诉 Codex。
 
-## 怎么判断该继续修还是交付 / Visual review
+可选的本地工具使用 Python 3.10+、FFmpeg 和 ffprobe，已在 Blender 5.1.2 测试。在 Skill 目录运行 `python scripts/studio.py doctor` 检查依赖。在完整源码仓库根目录运行 `python tests/smoke.py` 可测试示例建模、回读、渲染和抽帧。必要时设置 `BLENDER_BIN`。
 
-选定参考素材后，Codex 会把原画、当前最佳版和候选版放在同一机位下比较，优先修最差的角度，再检查相邻角度、另一侧和已认可的正脸。如果静帧更像了，转动时却突然变脸，就保留原来的最佳版。你不必每轮都说“继续”。
+</details>
 
-[分角度美术目标和验收方法](skills/anime-character-studio/references/quality.md)覆盖正脸、两侧斜脸、侧脸、后脑和整体画风。百分比用来表达美术预期。没有可靠参考的角度会标明推测，脚本不会自动给人物打相似度分数。
+## 先把 45° 留到最后
 
-交付时会分开说明外观和技术检查结果。若受阻或多种尝试都没改善，会保留最佳文件，标明未完成项，并在本地记录下一步。中断后可在同一项目继续。
+做阿笺时，我先用 30° 和 60° 调脸型，特意把中间的 45° 留着。等模型转到这一帧，再看远侧眼睛还露出多少、脸颊从哪里开始往下巴收。
 
-Codex compares the weakest view with the reference and the best saved version. It rechecks nearby angles, the opposite side and the approved front, and keeps a local record for resuming. [Visual targets](skills/anime-character-studio/references/quality.md) guide artistic review. Technical checks alone cannot establish likeness.
+<p align="center">
+  <img src="docs/media/study.webp" width="56%" alt="阿笺的头部转面参考，正面到侧面共六个角度">
+  <img src="docs/media/turn.webp" width="42.5%" alt="阿笺的 Blender 模型完整旋转一圈，展示两侧脸和后脑">
+  <br><sub>左 · 参考视频抽帧　　右 · 同一个 Blender 模型转一圈</sub>
+</p>
 
-## 范围与验证 / Scope and validation
+**看下图最右边的脸。** 早期试渲里，从面颊到下巴几乎是一条直线。调整后先有一段柔和的弧线，再慢慢收窄。
 
-这是给 Codex 使用的建模工作流和本地工具。示例脚本按输入的尺寸生成头部草稿。角色相似度、斜侧面、表情和动作仍需逐项看图确认。下载包不含 Blender、成品角色或私人参考素材。
+<p align="center">
+  <img src="docs/media/refined.webp" alt="精修后的正面、30° 和 45° 同一模型实渲" width="100%">
+  <br><sub>精修后　·　正面　 /　 30°　 /　 45°</sub>
+</p>
 
-Codex reads the references and performs the modeling work. The optional head scaffold uses measurements you supply. Expressions, likeness, skinning, unseen areas and motion need visual review. Blender, finished characters and personal reference media are not bundled.
+<details>
+<summary><strong>展开对照早期试渲</strong></summary>
 
-[本地工具说明 / Tools](skills/anime-character-studio/references/tools.md) · [斜面与眼睛 / Craft](skills/anime-character-studio/references/craft.md) · [全身绑定 / Rigging](skills/anime-character-studio/references/body.md)
+<img src="docs/media/early.webp" alt="阿笺早期试渲，观察右侧斜脸的下颌线和眼尾" width="100%">
 
-脚本测试环境为 Blender 5.1.2、Python 3.10 以上和带 ffprobe 的新版 FFmpeg。仓库内的 `python tests/smoke.py` 会在临时目录测试内置样例的生成、回读、实渲、转面、视频抽帧和轮廓检查。它只验证工具运行。角色是否好看，需要用未见过的参考独立建模后再看。
+</details>
 
-使用非标准安装路径时，把 Blender 可执行文件的路径告诉 Codex，或设置 `BLENDER_BIN`。在已解压的 Skill 目录中运行 `python scripts/studio.py doctor` 可以检查本地依赖。
+修完底模，阿笺转到 60° 时，远侧的眼睛还是露得太少。我用这句话描述要改的地方。
 
-For the optional tools use Python 3.10+, Blender (tested with 5.1.2) and recent FFmpeg with ffprobe. In the skill folder run `python scripts/studio.py doctor`. Set `BLENDER_BIN` if needed. Run `python tests/smoke.py` from the source repository for the full script test. It does not score the likeness of a character.
+> 转到 60° 时，让远侧的眼睛多露一点。接近正侧面时，让它自然被遮住。整个过渡要平滑。
+
+## 同一个动作，换三套衣服
+
+看她歪头笑的那一刻。三套造型用的是同一段动作，衣袖、裙摆和发饰让轮廓有了不同的变化。
+
+<p align="center">
+  <img src="docs/media/costumes.webp" alt="同一段 Blender 动作，阿笺身穿初衣、红梅初雪、醒狮闹春并排演示" width="100%">
+  <br><sub>初衣　 /　 红梅初雪　 /　 醒狮闹春</sub>
+</p>
+
+阿笺是这套工作流的开发案例，经过多轮建模、人工选稿和精修。下载包提供 Codex 指令、本地脚本和两组起稿参数。请自备 Blender 和角色素材。阿笺的工程、服装和原始视频不在包内。
+
+## 怎么判断做完了
+
+Codex 会优先修最差的角度，复查相邻视角、另一侧和已认可的正脸。某一帧更像了，转动却突然变脸，就回退到更好的版本。交付时分开说明外观与绑定检查结果，并记录未完成项，方便接着做。
+
+[分角度美术目标](skills/anime-character-studio/references/quality.md) 供看图判断。缺少参考的角度会单独说明，脚本不会自动给角色打相似度分数。
+
+[查看 Skill](skills/anime-character-studio/SKILL.md)　·　[眼神与轮廓](skills/anime-character-studio/references/craft.md)　·　[全身与绑定](skills/anime-character-studio/references/body.md)　·　[本地工具](skills/anime-character-studio/references/tools.md)
