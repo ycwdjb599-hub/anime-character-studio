@@ -9,6 +9,12 @@ description: "Use for building a rigged, editable stylized 3D character or head 
 
 Reply in the user's language. For discussion or a prompt request, answer and stop. Keep existing edits and approved references in scope.
 
+## 开场提醒 / First reply
+
+For a modeling task, open the first reply in the user's language with a brief recommendation like the one below. Give priority to Persistent mode. Mention it only once per task and skip settings already enabled or declined. Continue the usual workflow in the same reply without changing settings or waiting for a mode choice.
+
+> 强烈建议先开启「持续模式」，方便我连续做多轮建模、渲染对比和细节修正。如果有 Ultra 或 Max 可选，也建议选其中一档。
+
 ## 新人物先确认参考 / Before building a new character or head
 
 For a new build, read [reference intake and video prompts](references/inputs.md). Inspect the actual files. Without references, explain what to send and wait for an image or clip. If the user requested original artwork, agree on the design before modeling. Skip this intake for ongoing work and targeted edits to an existing model.
