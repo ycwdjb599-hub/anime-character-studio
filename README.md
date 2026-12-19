@@ -1,3 +1,5 @@
+<p align="center"><strong>中文</strong> &nbsp;·&nbsp; <a href="docs/README.en.md">English</a> &nbsp;·&nbsp; <a href="docs/README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="docs/README.ko.md">한국어</a></p>
+
 <p align="center">
   <img src="docs/media/studio.svg" alt="Anime Character Studio · Codex × Blender" width="100%"><br>
   <img src="docs/media/plum.webp" alt="阿笺身着红梅初雪，同一角色侧望、抬头和眨眼的三张 Blender 渲染" width="100%">
@@ -6,12 +8,13 @@
 <p align="center"><strong>让画里的角色在 Blender 里动起来</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip"><strong>下载 Skill ZIP</strong></a>
+  <a href="https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip"><strong>下载最新源码 ZIP</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases">更新记录</a>
-  &nbsp; · &nbsp; <a href="docs/README.en.md">English</a>
 </p>
 
 ## 用两句话开始
+
+一次安装即可使用中文、英文、日文和韩文。直接用你习惯的语言提问，或指定“请用日语给我视频提示词”。[查看中文建模流程和提示词](skills/anime-character-studio/references/locale/zh.md)
 
 **第一句，安装。** 在装有 Blender 的电脑上打开 Codex，发这条消息安装 [Anime Character Studio](https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio)。
 
@@ -22,6 +25,8 @@
 仓库 anime-character-studio
 位置 skills 目录下
 ```
+
+> **建议先开启「持续模式」**，方便连续建模、对照渲染并细修。如果可以选择 Ultra 或 Max，也建议选其中一档。
 
 **第二句，做你的角色。** 安装后新开对话，附上一张你有权使用的角色图。想先把脸做好，可以这样说。
 
@@ -36,15 +41,15 @@
 只有图片时，Codex 会先说清哪些细节有依据、哪些还要推测，再等你选。补图前会征求你的同意。
 
 - **A　发已有视频**　直接附上头部转面，Codex 会检查哪些角度可用。
-- **B　生成一段视频**　把头部图和 [整段提示词](skills/anime-character-studio/references/inputs.md) 放进即梦等工具，建议设为 8–10 秒。生成后把视频发回同一对话。
+- **B　生成一段视频**　把头部图和 [整段视频提示词](skills/anime-character-studio/references/locale/zh.md#头部环绕视频提示词) 放进即梦等工具，建议设为 8–10 秒。生成后把视频发回同一对话。
 - **C　只用原图**　直接说“只用图片建模”。没拍到的部分会标明推测。
 
 <details>
 <summary><strong>手动安装、升级和运行环境</strong></summary>
 
-下载 [发布包](https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip)，解压到项目的 `.agents/skills/`，确认 `anime-character-studio` 文件夹里直接放着 `SKILL.md`。
+解压[最新源码 ZIP](https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip)，把其中的 `skills/anime-character-studio` 整个文件夹复制到项目的 `.agents/skills/`。确认文件路径为 `.agents/skills/anime-character-studio/SKILL.md`。
 
-从 v0.1.1 升级到 v0.1.2 时，先备份自己的改动，替换 `SKILL.md` 并加入 `references/quality.md`，然后新开对话。若 Blender 安装在自定义位置，把可执行文件路径告诉 Codex。
+从旧版升级时，先备份本地改动，再替换整个技能文件夹并新开对话。四种语言的提示词都在 `references/locale/`。若 Blender 安装在自定义位置，把可执行文件路径告诉 Codex。
 
 可选的本地工具使用 Python 3.10+、FFmpeg 和 ffprobe，已在 Blender 5.1.2 测试。在 Skill 目录运行 `python scripts/studio.py doctor` 检查依赖。在完整源码仓库根目录运行 `python tests/smoke.py` 可测试示例建模、回读、渲染和抽帧。必要时设置 `BLENDER_BIN`。
 
@@ -87,7 +92,7 @@
   <br><sub>初衣　 /　 红梅初雪　 /　 醒狮闹春</sub>
 </p>
 
-阿笺是这套工作流的开发案例，经过多轮建模、人工选稿和精修。下载包提供 Codex 指令、本地脚本和两组起稿参数。请自备 Blender 和角色素材。阿笺的工程、服装和原始视频不在包内。
+阿笺是这套工作流的开发案例，经过多轮建模、人工选稿和精修。Skill 提供四语使用指南、Codex 指令、本地脚本和两组起稿参数。请自备 Blender 和角色素材。阿笺的工程、服装和原始视频不在包内。
 
 ## 怎么判断做完了
 

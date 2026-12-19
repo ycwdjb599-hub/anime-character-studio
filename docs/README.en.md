@@ -1,3 +1,5 @@
+<p align="center"><a href="../README.md">中文</a> &nbsp;·&nbsp; <strong>English</strong> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.ko.md">한국어</a></p>
+
 <p align="center">
   <img src="media/studio.svg" alt="Anime Character Studio · Codex × Blender" width="100%"><br>
   <img src="media/plum.webp" alt="Three Blender renders of A-Jian in her winter outfit, looking up and winking" width="100%">
@@ -6,12 +8,13 @@
 <p align="center"><strong>Turn a drawing into an editable Blender character with Codex.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip"><strong>Download Skill ZIP</strong></a>
+  <a href="https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip"><strong>Download latest source ZIP</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases">Releases</a>
-  &nbsp; · &nbsp; <a href="../README.md">中文</a>
 </p>
 
 ## Two messages to get started
+
+One installation supports Chinese, English, Japanese and Korean. Write in your preferred language or ask for a specific one, such as “Give me the video prompt in Japanese.” [English workflow and prompts](../skills/anime-character-studio/references/locale/en.md)
 
 **1. Install the skill.** On a computer with Blender installed, ask Codex to install [Anime Character Studio](https://github.com/ycwdjb599-hub/anime-character-studio/tree/main/skills/anime-character-studio).
 
@@ -22,6 +25,8 @@ Repo  anime-character-studio
 Install the same-named skill
 from the skills folder.
 ```
+
+> **We recommend turning on Persistent mode first** to keep modeling, comparing renders and refining the details over several passes. Choose Ultra or Max if available.
 
 **2. Attach your art.** In a new chat, share a character drawing you have permission to use. To review the face before committing to a full build, try this.
 
@@ -39,15 +44,15 @@ body, clothes and rig.
 With stills alone, Codex explains which details it can see and what it would have to infer. It asks before generating more art and waits for your choice.
 
 - **A · Use a clip you have.** Send a head turn. Codex checks which views are reliable.
-- **B · Make a clip.** Use a head study and the [video prompt](../skills/anime-character-studio/references/inputs.md) in a video tool. Try an 8–10 second orbit and return the clip to the same chat.
+- **B · Make a clip.** Use a head study and the [video prompt](../skills/anime-character-studio/references/locale/en.md#head-orbit-video-prompt) in a video tool. Try an 8–10 second orbit and return the clip to the same chat.
 - **C · Work from stills.** Say “use the images alone.” Codex will flag inferred details.
 
 <details>
 <summary><strong>Manual installation, upgrades and requirements</strong></summary>
 
-Extract the [release ZIP](https://github.com/ycwdjb599-hub/anime-character-studio/releases/latest/download/anime-character-studio.zip) into your project's `.agents/skills/`. Check that `SKILL.md` sits directly inside `anime-character-studio`.
+Extract the [latest source ZIP](https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip). Copy the entire `skills/anime-character-studio` folder into your project's `.agents/skills/`. Check for `.agents/skills/anime-character-studio/SKILL.md`.
 
-For v0.1.1 → v0.1.2, back up local edits, replace `SKILL.md` and add `references/quality.md`. Start a new chat. If Blender is installed in a custom location, give Codex the executable path.
+To upgrade, back up local edits, replace the whole skill folder and start a new chat. All four sets of prompts live in `references/locale/`. If Blender is installed in a custom location, give Codex the executable path.
 
 The optional tools use Python 3.10+, FFmpeg and ffprobe. Tested with Blender 5.1.2. Run `python scripts/studio.py doctor` from the skill folder to check dependencies. Run `python tests/smoke.py` from the full repository to test the sample build, reopening, rendering and frame extraction. Set `BLENDER_BIN` if needed.
 
@@ -90,7 +95,7 @@ Watch her lean forward and smile. Each outfit uses the same performance, so you 
   <br><sub>First Dress　 /　 Plum Blossom Snow　 /　 Spring Lion</sub>
 </p>
 
-A-Jian was developed through several rounds of modeling, human selection and refinement. The download contains Codex instructions, local scripts and two sample profiles. Bring your own artwork and Blender installation. A-Jian's project files, outfits and source footage are not included.
+A-Jian was developed through several rounds of modeling, human selection and refinement. The skill includes guides in four languages, Codex instructions, local scripts and two sample profiles. Bring your own artwork and Blender installation. A-Jian's project files, outfits and source footage are not included.
 
 ## What counts as finished?
 

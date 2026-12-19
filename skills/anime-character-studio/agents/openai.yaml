@@ -1,4 +1,4 @@
 interface:
   display_name: "Anime Character Studio"
-  short_description: "从参考图或转面视频制作可编辑的 Blender 三维人物，检查多角度效果"
-  default_prompt: "用 $anime-character-studio 制作 Blender 角色。先说清楚参考素材能确定什么、还缺什么。只有图片时请给我视频提示词，等我选好再建模。"
+  short_description: "Blender 角色建模 · 3D characters · キャラクター制作 · 캐릭터 모델링"
+  default_prompt: "用 $anime-character-studio 制作 Blender 角色。请沿用当前对话的语言。先说清楚参考素材能确定什么、还缺什么。只有图片时请给我视频提示词，等我选好再建模。"
