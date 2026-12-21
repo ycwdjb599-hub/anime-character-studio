@@ -101,3 +101,7 @@ Codex 会优先修最差的角度，复查相邻视角、另一侧和已认可�
 [分角度美术目标](skills/anime-character-studio/references/quality.md) 供看图判断。缺少参考的角度会单独说明，脚本不会自动给角色打相似度分数。
 
 [查看 Skill](skills/anime-character-studio/SKILL.md)　·　[眼神与轮廓](skills/anime-character-studio/references/craft.md)　·　[全身与绑定](skills/anime-character-studio/references/body.md)　·　[本地工具](skills/anime-character-studio/references/tools.md)
+
+## 许可
+
+技能目录中列明的原创说明、提示词、脚本和两组起稿参数采用 [MIT 许可证](skills/anime-character-studio/LICENSE)。[授权范围](skills/anime-character-studio/LICENSE-SCOPE.md)不包含阿笺的演示图、视频、模型、服装、`docs/media/` 或第三方素材。

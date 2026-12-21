@@ -104,3 +104,7 @@ Codex は最も違和感のある角度から直し、その前後、反対側�
 [角度ごとの確認項目](../skills/anime-character-studio/references/quality.md)を見ながら判断します。資料のない角度は明記し、スクリプトによる類似度の自動採点は行いません。
 
 [スキル本体](../skills/anime-character-studio/SKILL.md)　·　[目線と輪郭](../skills/anime-character-studio/references/craft.md)　·　[全身とリグ](../skills/anime-character-studio/references/body.md)　·　[ローカルツール](../skills/anime-character-studio/references/tools.md)
+
+## ライセンス
+
+[適用範囲](../skills/anime-character-studio/LICENSE-SCOPE.md)に記載されたオリジナルのスキルファイルは、[MIT ライセンス](../skills/anime-character-studio/LICENSE)で提供します。阿箋（A-Jian）のデモ画像・動画・モデル・衣装、`docs/media/`、第三者の素材は対象外です。

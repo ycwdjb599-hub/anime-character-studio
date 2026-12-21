@@ -104,3 +104,7 @@ Codex는 가장 어색한 각도부터 수정하고 인접한 각도와 반대�
 [각도별 확인 항목](../skills/anime-character-studio/references/quality.md)을 기준으로 눈으로 판단합니다. 참고 자료가 없는 각도는 따로 표시하며 스크립트로 유사도 점수를 자동 산출하지 않습니다.
 
 [스킬 본문](../skills/anime-character-studio/SKILL.md)　·　[눈매와 윤곽](../skills/anime-character-studio/references/craft.md)　·　[전신과 리깅](../skills/anime-character-studio/references/body.md)　·　[로컬 도구](../skills/anime-character-studio/references/tools.md)
+
+## 라이선스
+
+[적용 범위](../skills/anime-character-studio/LICENSE-SCOPE.md)에 명시된 자체 제작 스킬 파일에 [MIT 라이선스](../skills/anime-character-studio/LICENSE)가 적용됩니다. 아젠(A-Jian)의 데모 이미지·영상·모델·의상, `docs/media/`, 제3자 자료에는 적용되지 않습니다.

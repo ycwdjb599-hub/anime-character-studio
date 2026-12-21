@@ -104,3 +104,7 @@ Codex works on the weakest view first, then checks nearby angles, the other side
 The [view-by-view targets](../skills/anime-character-studio/references/quality.md) guide visual judgment. Inferred angles are labeled. The scripts do not calculate a likeness score.
 
 [Read the skill](../skills/anime-character-studio/SKILL.md)　·　[Faces and eyes](../skills/anime-character-studio/references/craft.md)　·　[Body and rig](../skills/anime-character-studio/references/body.md)　·　[Local tools](../skills/anime-character-studio/references/tools.md)
+
+## License
+
+The original skill files listed in the [license scope](../skills/anime-character-studio/LICENSE-SCOPE.md) are available under the [MIT License](../skills/anime-character-studio/LICENSE). A-Jian demo images, videos, models and outfits, `docs/media/`, and third-party materials are not covered.
