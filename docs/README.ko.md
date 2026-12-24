@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip"><strong>최신 소스 ZIP 다운로드</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases">릴리스 기록</a>
+  &nbsp; · &nbsp; <a href="https://patreon.com/TYDevLab">Patreon에서 후원하기</a>
 </p>
 
 ## 메시지 두 개로 시작하기

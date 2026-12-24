@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://github.com/ycwdjb599-hub/anime-character-studio/archive/refs/heads/main.zip"><strong>最新版のソース ZIP をダウンロード</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/ycwdjb599-hub/anime-character-studio/releases">リリース履歴</a>
+  &nbsp; · &nbsp; <a href="https://patreon.com/TYDevLab">Patreonで応援する</a>
 </p>
 
 ## 2つのメッセージで始める
